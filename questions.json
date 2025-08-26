@@ -1,0 +1,222 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which word has a vowel digraph?",
+    "Q_sound": "",
+    "options": [
+      {"text": "ship", "audio": "./sound/ship.mp3"},
+      {"text": "rain", "audio": "./sound/rain.mp3"},
+      {"text": "duck", "audio": "./sound/duck.mp3"}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Click to hear the word.<br>Identify the consonant digraph in this word",
+    "Q_sound": "./sound/whale.mp3",
+    "options": [
+      {"text": "wh", "audio": ""},
+      {"text": "al", "audio": ""},
+      {"text": "le", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Which word contains a vowel digraph?",
+    "Q_sound": "",
+    "options": [
+      {"text": "moon", "audio": "./sound/moon.mp3"},
+      {"text": "stamp", "audio": "./sound/stamp.mp3"},
+      {"text": "brush", "audio": "./sound/brush.mp3"}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Click to hear the word.<br>Which consonant digraph is in the word?",
+    "Q_sound": "./sound/chess.mp3",
+    "options": [
+      {"text": "e", "audio": ""},
+      {"text": "es", "audio": ""},
+      {"text": "ch", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Click to hear the word.<br>What is the vowel digraph in the word?",
+    "Q_sound": "./sound/beach.mp3",
+    "options": [
+      {"text": "ea", "audio": ""},
+      {"text": "ch", "audio": ""},
+      {"text": "b", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Which word contains a consonant digraph?",
+    "Q_sound": "",
+    "options": [
+      {"text": "cool", "audio": "./sound/cool.mp3"},
+      {"text": "boat", "audio": "./sound/boat.mp3"},
+      {"text": "cheese", "audio": "./sound/cheese.mp3"}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "In which word is \"th\" a consonant digraph?",
+    "Q_sound": "",
+    "options": [
+      {"text": "bike", "audio": "./sound/bike.mp3"},
+      {"text": "train", "audio": "./sound/train.mp3"},
+      {"text": "thin", "audio": "./sound/thin.mp3"}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Which of the following words has a vowel digraph?",
+    "Q_sound": "",
+    "options": [
+      {"text": "clean", "audio": "./sound/clean.mp3"},
+      {"text": "hand", "audio": "./sound/hand.mp3"},
+      {"text": "black", "audio": "./sound/black.mp3"}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Which word contains a consonant digraph?",
+    "Q_sound": "",
+    "options": [
+      {"text": "rain", "audio": "./sound/rain.mp3"},
+      {"text": "bone", "audio": "./sound/bone.mp3"},
+      {"text": "phone", "audio": "./sound/phone.mp3"}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Click to hear the word.<br>Identify the vowel digraph in this word.",
+    "Q_sound": "./sound/spoon.mp3",
+    "options": [
+      {"text": "oo", "audio": ""},
+      {"text": "sp", "audio": ""},
+      {"text": "n", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Click to hear the word.<br>Which consonant digraph is in word?",
+    "Q_sound": "./sound/whisper.mp3",
+    "options": [
+      {"text": "wh", "audio": ""},
+      {"text": "pe", "audio": ""},
+      {"text": "er", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Which word has a vowel digraph?",
+    "Q_sound": "",
+    "options": [
+      {"text": "goat", "audio": "./sound/goat.mp3"},
+      {"text": "crab", "audio": "./sound/crab.mp3"},
+      {"text": "drum", "audio": "./sound/drum.mp3"}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Click to hear the word.<br>What is the consonant digraph in word?",
+    "Q_sound": "./sound/shock.mp3",
+    "options": [
+      {"text": "ho", "audio": ""},
+      {"text": "oc", "audio": ""},
+      {"text": "ck", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Which of the following contains a vowel digraph?",
+    "Q_sound": "",
+    "options": [
+      {"text": "thin", "audio": "./sound/thin.mp3"},
+      {"text": "team", "audio": "./sound/team.mp3"},
+      {"text": "trick", "audio": "./sound/trick.mp3"}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Click to hear the word.<br>Which consonant digraph is in word?",
+    "Q_sound": "./sound/thumb.mp3",
+    "options": [
+      {"text": "th", "audio": ""},
+      {"text": "um", "audio": ""},
+      {"text": "mb", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Which word has a vowel digraph?",
+    "Q_sound": "",
+    "options": [
+      {"text": "food", "audio": "./sound/food.mp3"},
+      {"text": "grip", "audio": "./sound/grip.mp3"},
+      {"text": "bell", "audio": "./sound/bell.mp3"}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Click to hear the word.<br>Identify the consonant digraph in word",
+    "Q_sound": "./sound/wheat.mp3",
+    "options": [
+      {"text": "at", "audio": ""},
+      {"text": "ea", "audio": ""},
+      {"text": "wh", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Click to hear the word.<br>What is the vowel digraph in word?",
+    "Q_sound": "./sound/train.mp3",
+    "options": [
+      {"text": "ai", "audio": ""},
+      {"text": "tr", "audio": ""},
+      {"text": "n", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Click to hear the word.<br>What consonant digraph is in word?",
+    "Q_sound": "./sound/chase.mp3",
+    "options": [
+      {"text": "ch", "audio": ""},
+      {"text": "as", "audio": ""},
+      {"text": "e", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Click to hear the word.<br>What vowel digraph is in word?",
+    "Q_sound": "./sound/blue.mp3",
+    "options": [
+      {"text": "lu", "audio": ""},
+      {"text": "ue", "audio": ""},
+      {"text": "l", "audio": ""}
+    ],
+    "correct": 1
+  }
+]
